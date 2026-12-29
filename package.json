@@ -1,0 +1,38 @@
+{
+  "name": "openapi-auth-auditor",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline OpenAPI 3.0/3.1 & Swagger 2.0 OWASP API Security Top 10:2023 static auditor with native OASIS SARIF 2.1.0 output.",
+  "type": "module",
+  "license": "MIT",
+  "author": "VeriStack Studio / NhanNT Studio",
+  "homepage": "https://github.com/NGrey9/openapi-auth-auditor",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NGrey9/openapi-auth-auditor.git"
+  },
+  "bin": {
+    "openapi-auth-auditor": "./bin/openapi-auth-auditor.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "demo": "node bin/openapi-auth-auditor.mjs --demo"
+  },
+  "keywords": [
+    "openapi",
+    "swagger",
+    "owasp-api-top-10",
+    "api-security",
+    "bola",
+    "mass-assignment",
+    "ssrf",
+    "sarif",
+    "static-analysis",
+    "zero-dependency"
+  ]
+}
